@@ -18,12 +18,4 @@ I'm a student on a journey into software development. I enjoy exploring how thin
 
 ---
 
-## 🛠️ Projects
-
-### 🌐 Web Portfolio
-A personal portfolio website to showcase who I am and what I'm building.
-> *Work in progress — growing as I learn.*
-
----
-
 *Thanks for stopping by! Feel free to explore my repos.* 🚀
