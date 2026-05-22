@@ -12,8 +12,6 @@ I'm a student on a journey into software development. I enjoy exploring how thin
 
 ## 🌱 What I'm Learning
 
-- **CSS** — styling and bringing designs to life
-- **JavaScript** — making things interactive on the web
 - **Java** — understanding programming fundamentals and logic
 
 ---
